@@ -13,7 +13,7 @@ describe("StoryCircle", () => {
   it("показывает имя пользователя и аватар", () => {
     render(<StoryCircle story={story} onClick={() => {}} />);
 
-    expect(screen.getByText("Петя")).toBeInTheDocument();
+    expect(screen.getByText("Аня")).toBeInTheDocument();
     expect(screen.getByText("А")).toBeInTheDocument();
   });
 

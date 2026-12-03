@@ -1,3 +1,4 @@
+const unusedVariable = 123;
 import { useEffect, useState } from "react";
 import Header from "./components/Header";
 import StoryList from "./components/StoryList";
